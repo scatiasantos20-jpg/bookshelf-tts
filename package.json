@@ -1,0 +1,23 @@
+{
+  "name": "bookshelf-tts-service",
+  "version": "0.1.0",
+  "description": "Mini-serviço que envolve o msedge-tts para dar voz à app Bookshelf (chamado pelo backend PHP, nunca diretamente pelo browser)",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "msedge-tts": "^2.0.7"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "tsx": "^4.23.12",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.13.3"
+  }
+}
